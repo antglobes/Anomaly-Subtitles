@@ -250,5 +250,5 @@ function on_option_change(options)
 end
 
 function on_game_start()
-    RegisterScriptCallback("hfg_on_option_change", on_option_change)
+    RegisterScriptCallback("as_on_option_change", on_option_change)
 end
