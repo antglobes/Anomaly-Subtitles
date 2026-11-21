@@ -245,7 +245,7 @@ function ui_mcm.UI_MCM.Update(self)
 end
 
 function on_option_change(options)
-    setup_log(options["misc"]["debug_level"], LOG_HEADER, options["misc"]["enable_debug"])
+    setup_log(options["debug_level"], LOG_HEADER, options["enable_debug"])
     dbg("debug", "Received options")
 end
 
