@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<!--monolith_3-->
+	
+	<!--fight/attack-->
+
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_1">
+		<text>Защитим Монолит!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_2">
+		<text>За Монолит!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_3">
+		<text>Веду бой с противником.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_4">
+		<text>Враг в зоне видимости. Веду бой.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_5">
+		<text>Вперёд!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_6">
+		<text>Противник! Ликвидировать.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_7">
+		<text>Искореним врагов Монолита.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_8">
+		<text>Вперёд, братья!</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_many_1">
+		<text>Враги Монолита! Ликвидировать.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_many_2">
+		<text>Искореним их, братья!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_many_3">
+		<text>Враги! Провожу ликвидацию.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_many_4">
+		<text>Противники! Веду бой.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_many_5">
+		<text>Противники в зоне эффективного огня.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_many_6">
+		<text>Уничтожайте врагов!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_many_7">
+		<text>Убивайте врагов!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_many_8">
+		<text>Братья, убивайте их!</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_one_1">
+		<text>Враг Монолита! Искореняем.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_one_2">
+		<text>Вражеская единица в зоне поражения.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_attack_one_3">
+		<text>Уничтожаю его!</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_1">
+		<text>Защитим Монолит!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_2">
+		<text>За Монолит!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_3">
+		<text>Веду бой с противником.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_4">
+		<text>Враг в зоне видимости. Веду бой.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_5">
+		<text>Вперёд!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_6">
+		<text>Противник! Ликвидировать.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_7">
+		<text>Искореним врагов Монолита.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_8">
+		<text>Вперёд, братья!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_9">
+		<text>Враги Монолита! Ликвидировать.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_10">
+		<text>Искореним их, братья!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_11">
+		<text>Враги! Провожу ликвидацию.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_12">
+		<text>Противники! Веду бой.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_13">
+		<text>Противники в зоне эффективного огня.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_14">
+		<text>Уничтожайте врагов!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_15">
+		<text>Убивайте врагов!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_16">
+		<text>Братья, убивайте их!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_17">
+		<text>Враг Монолита! Искореняем.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_18">
+		<text>Вражеская единица в зоне поражения.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_19">
+		<text>Уничтожаю его!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_20">
+		<text>Враг убит.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_21">
+		<text>Я убил его.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_22">
+		<text>Искоренён.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_23">
+		<text>Враг Монолита убит.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_attack_script_attack_24">
+		<text>Цель поражена.</text>
+	</string>
+	
+	
+	<!--fight/backup-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_backup_backup_1">
+		<text>Ты будешь ликвидирован!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_backup_backup_2">
+		<text>Не уйдёшь, враг Монолита!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_backup_backup_3">
+		<text>Умирай! </text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_backup_backup_4">
+		<text>Искоренить! </text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_backup_backup_5">
+		<text>Ты не коснёшься Монолита! </text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_backup_backup_6">
+		<text>Получай, слепец! </text>
+	</string>
+	
+	<!--fight/cover_fire-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_cover_fire_cover_fire_1">
+		<text>Я прикрываю!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_cover_fire_cover_fire_2">
+		<text>Я буду следить за врагом!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_cover_fire_cover_fire_3">
+		<text>Иди! Я буду защищать!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_cover_fire_cover_fire_4">
+		<text>Иди! Я на готове!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_cover_fire_cover_fire_5">
+		<text>Я буду прикрывать!</text>
+	</string>
+
+	
+	<!--fight/death-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_death_death_1">
+		<text>...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_death_death_2">
+		<text>Монолит...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_death_death_3">
+		<text>Моно.лит..</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_death_death_4">
+		<text>...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_death_death_5">
+		<text>...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_death_death_6">
+		<text>...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_death_death_7">
+		<text>...</text>
+	</string>
+	
+	<!--fight/detour-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_detour_detour_1">
+		<text>Обхожу противника! Прикройте!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_detour_detour_2">
+		<text>Маневрирую! Обеспечьте безопасность!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_detour_detour_3">
+		<text>Я зайду с другой стороны! Прикройте!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_detour_detour_4">
+		<text>Я обойду его! Прошу помощи!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_detour_detour_5">
+		<text>Я обойду его и уничтожу! Нужно прикрытие!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_detour_detour_6">
+		<text>Братья, я обойду его! Помогите мне!</text>
+	</string>
+	
+	<!--fight/enemy-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_enemy_1">
+		<text>Противник!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_enemy_2">
+		<text>Обнаружен противник!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_enemy_3">
+		<text>Внимание! Противник!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_enemy_4">
+		<text>Братья! Здесь враг!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_enemy_5">
+		<text>Вижу врага!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_enemy_6">
+		<text>Братья! Враг Монолита!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_enemy_7">
+		<text>Братья, внимание! Противник!</text>
+	</string>
+	
+	<!--fight/enemy_down-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_down_enemy_down_1">
+		<text>Враг убит.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_down_enemy_down_2">
+		<text>Я убил его.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_down_enemy_down_3">
+		<text>Искоренён.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_down_enemy_down_4">
+		<text>Враг Монолита убит.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_down_enemy_down_5">
+		<text>Цель поражена.</text>
+	</string>
+	
+	<!--fight/enemy_hit-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_hit_enemy_hit_1">
+		<text>Враг ранен!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_hit_enemy_hit_2">
+		<text>Я ранил его!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_hit_enemy_hit_3">
+		<text>Я попал в него!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_hit_enemy_hit_4">
+		<text>Враг Монолита ранен!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_enemy_hit_enemy_hit_5">
+		<text>Я ранил противника!</text>
+	</string>
+	
+	<!--fight/fire-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_fire_fire_1">
+		<text>Ты будешь ликвидирован!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_fire_fire_2">
+		<text>Не уйдёшь, враг Монолита!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_fire_fire_3">
+		<text>Умирай!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_fire_fire_4">
+		<text>Искоренить!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_fire_fire_5">
+		<text>Ты не коснёшься Монолита!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_fire_fire_6">
+		<text>Получай, слепец!</text>
+	</string>
+	
+	<!--fight/friend_hitted-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_friend_hitted_hit_friend_1">
+		<text>Здесь раненый!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_friend_hitted_hit_friend_2">
+		<text>Наш брат ранен!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_friend_hitted_hit_friend_3">
+		<text>Ранен слуга Монолита!</text>
+	</string>
+	
+	<!--fight/friendly_fire-->
+	
+	<!--fight/friendly_grenade-->
+	
+	<!--fight/grenade-->
+	
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_1">
+		<text>Граната! </text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_2">
+		<text>Граната! </text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_3">
+		<text>Внимание, граната!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_4">
+		<text>Братья, граната!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_5">
+		<text>Осторожно, граната!</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_ready_1">
+		<text>Лови, враг Монолита!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_ready_2">
+		<text>Лови гранату, червь!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_ready_3">
+		<text>Лови гранату, враг Монолита!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_ready_4">
+		<text>Тебе граната, враг!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_ready_5">
+		<text>Получай гранату, червь!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_ready_6">
+		<text>Вот тебе граната!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_grenade_grenade_ready_7">
+		<text>Получай, враг!</text>
+	</string>
+	
+	
+	<!--fight/hit-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_hit_hit_3">
+		<text>Я ранен!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_hit_hit_4">
+		<text>... Я ранен, братья!</text>
+	</string>
+	
+	<!--fight/post_combat_wait-->
+	
+	<!--fight/searching_enemy-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_enemy_lost_1">
+		<text>Противник. Его нужно найти.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_enemy_lost_2">
+		<text>Враг Монолита! Его нужно найти!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_enemy_lost_3">
+		<text>Врага не наблюдаю! Разыскать!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_enemy_lost_4">
+		<text>Он сменил позицию! Ищите, братья!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_enemy_lost_5">
+		<text>Враг не обнаружен! Продолжаю поиск!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_enemy_lost_6">
+		<text>Враг рядом! Обнаружить и искоренить!</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_search_1">
+		<text>Уничтожим его, братья!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_search_2">
+		<text>Убьём его, братья!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_search_3">
+		<text>Вперёд, убьём его!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_search_4">
+		<text>Нужно уничтожить его!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_search_5">
+		<text>Ликвидируем его!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_searching_enemy_search_6">
+		<text>Искореним врага, братья!</text>
+	</string>
+	
+	<!--fight/threat-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_threat_threat_close_1">
+		<text>Ты не уйдешь!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_threat_threat_close_2">
+		<text>Тебе не скрыться, червь!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_threat_threat_close_3">
+		<text>Сейчас ты будешь уничтожен!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_threat_threat_close_4">
+		<text>Ты не скроешься от слуг Монолита!</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_threat_threat_distant_1">
+		<text>Слуга Монолита уничтожит тебя!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_threat_threat_distant_2">
+		<text>Скоро Монолит покарает тебя!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_threat_threat_distant_3">
+		<text>Червь, ты будешь растоптан!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_threat_threat_distant_4">
+		<text>Скоро ты умрешь, враг Монолита!</text>
+	</string>
+	
+	<!--fight/tolls-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_fight_tolls_tolls_1">
+		<text>Наш брат покинул нас!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_tolls_tolls_2">
+		<text>Братья, один из нас погиб!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_tolls_tolls_3">
+		<text>Нас стало меньше, братья!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_fight_tolls_tolls_4">
+		<text>Слуга Монолита погиб!</text>
+	</string>
+	
+	<!--help/wounded-->
+
+	<string id="as_sub_characters_voice_human_monolith_3_help_wounded_kill_wounded_1">
+		<text>Умирай.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_help_wounded_kill_wounded_2">
+		<text>Ты не осквернишь Монолит.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_help_wounded_kill_wounded_3">
+		<text>Искореняю врага Монолита.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_help_wounded_kill_wounded_4">
+		<text>Подлежит ликвидации</text>
+	</string>
+	
+	<!--help/wounded_heavy-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_help_wounded_heavy_help_2">
+		<text>Монолит....</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_help_wounded_heavy_help_3">
+		<text>Слу....га Твой....</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_help_wounded_heavy_help_4">
+		<text>Бра...тья...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_help_wounded_heavy_help_5">
+		<text>Братья!...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_help_wounded_heavy_help_6">
+		<text>Братья, я не могу двигаться!...</text>
+	</string>
+	
+	<!--help/wounded_thanx-->
+	<!--reactions/story-->
+	
+	<!--states/idle-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_1">
+		<text>И придёт день, И воссияет вновь Монолит во славе своей.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_2">
+		<text>Что я?! Здесь... Нет... Монолит. Великий Монолит. Где Ты?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_3">
+		<text>Монолит... Он ушёл от нас.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_4">
+		<text>А вчера вода с неба... Мокро. Холодно. Мне холодно.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_5">
+		<text>Но пришёл тогда первый от Монолита и сказал: "Вразумитесь.". Но не слушали они.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_6">
+		<text>Монолит. Монолит. Вернись к покинутым детям своим.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_7">
+		<text>И в тот день, когда будет признан достойный, Монолит вернётся.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_8">
+		<text>Мне нужно. Нужно вспомнить. Монолит. Помоги мне.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_9">
+		<text>Не оставляй меня, Монолит. Не оставляй нас, твоих детей.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_10">
+		<text>Монолит это свет и знания, знания и свет, Он вернётся, вернётся.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_11">
+		<text>Придёт время, избранные спасутся, Монолит даст им совершенство.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_12">
+		<text>Никому не верь, кроме Монолита и братьев твоих. Никому.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_13">
+		<text>Враги близко. Такова воля Монолита.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_14">
+		<text>Мы знаем, что они хотят, но мы выполним своё предназначение: мы защитим Монолит. Он вернётся и возрадуется. Он возрадуется, мы возрадуемся.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_15">
+		<text>Они думали застать нас врасплох, но великий Монолит дал нам силу, открыл нам глаза.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_16">
+		<text>Монолит, почему Ты оставил нас? Мы плачем, мы ждём.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_17">
+		<text>Монолит, Твои дети ждут Тебя, Твою мудрость, Твою силу, Твой свет.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_18">
+		<text>Мы сильны Твоей волей, Монолит. Ты направил нас, Ты дал нам видеть и знать. Почему мы не слышим Твой голос?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_19">
+		<text>Монолит...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_20">
+		<text>Монолит. Великий Монолит.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_21">
+		<text>*кашель*</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_22">
+		<text>*кашель*</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_idle_idle_23">
+		<text>*кашель*</text>
+	</string>
+	
+	<!--states/loot-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_states_loot_loot_bad_1">
+		<text>Здесь нет ничего для слуг Монолита.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_loot_loot_bad_2">
+		<text>Монолит ничего не обрёл здесь.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_loot_loot_bad_3">
+		<text>Здесь нет пользы для Монолита.</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_monolith_3_states_loot_loot_begin_1">
+		<text>Снаряжение. Живым слугам Монолита.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_loot_loot_begin_2">
+		<text>Ушедшим не потребно. Возьмёт остающийся.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_loot_loot_begin_3">
+		<text>"Предел не всякой вещи близок" — сказал Монолит.</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_monolith_3_states_loot_loot_good_1">
+		<text>Всё для блага Монолита.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_loot_loot_good_2">
+		<text>Для Монолита.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_loot_loot_good_3">
+		<text>Да укрепится этим Монолит.</text>
+	</string>
+	
+	<!--states/meet-->
+	
+	<!--states/panic_human-->
+
+	<!--states/panic_monster-->
+	
+	<!--states/sleep-->
+	
+	<string id="as_sub_characters_voice_human_monolith_3_states_sleep_sleep_5">
+		<text>...Монолит...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_monolith_3_states_sleep_sleep_7">
+		<text>...Монолит...я Твой верный слуга...</text>
+	</string>
+
+	<!--talk/intros-->
+	
+	<!--talk/jokes-->
+</string_table>
