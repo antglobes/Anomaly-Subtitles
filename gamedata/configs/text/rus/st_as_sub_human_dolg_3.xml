@@ -1,0 +1,1156 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<!--dolg_3-->
+	<!--alife/attack-->
+	<string id="as_sub_characters_voice_human_dolg_3_alife_attack_actor_in_battle_1">
+		<text>Бойцы, вперёд!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_alife_attack_actor_in_battle_2">
+		<text>Пошла работа!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_alife_attack_actor_in_battle_3">
+		<text>Зачистим в ноль!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_alife_attack_attack_begin_1">
+		<text>Внимание, боевая готовность!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_alife_attack_attack_begin_2">
+		<text>Бойцы! Есть работа, выдвигаемся!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_alife_attack_attack_begin_3">
+		<text>Всем проверить оружие! Следуем за ведущим!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_alife_attack_attack_ready_1">
+		<text>Бойцы, по-одному!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_alife_attack_attack_ready_2">
+		<text>Рассредоточиться, быстро!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_alife_attack_attack_ready_3">
+		<text>Рассредоточиться и приготовиться к бою!</text>
+	</string>
+	
+	
+	
+	<!--fight/attack-->
+
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_1">
+		<text>Пошла работа!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_2">
+		<text>Вот это дело!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_3">
+		<text>Вперёд!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_4">
+		<text>В мясо!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_5">
+		<text>Уничтожить врага!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_6">
+		<text>Зачистим в ноль!</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_many_1">
+		<text>Клади всех!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_many_2">
+		<text>Вали их!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_many_3">
+		<text>Вали гадов!</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_one_1">
+		<text>Меси его!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_one_2">
+		<text>Делаем его!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_one_3">
+		<text>Вали его!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_one_4">
+		<text>Вали гада!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_attack_one_5">
+		<text>Кладём его!</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_1">
+		<text>В мясо!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_2">
+		<text>Уничтожить врага!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_3">
+		<text>Зачистим в ноль!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_4">
+		<text>Клади всех!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_5">
+		<text>Вали их!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_6">
+		<text>Вали гадов!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_7">
+		<text>Вот так вот!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_8">
+		<text>В точку!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_9">
+		<text>Продырявил гада!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_10">
+		<text>На гад, на!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_11">
+		<text>На тебе, на!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_12">
+		<text>А вот тебе!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_13">
+		<text>На тебе!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_14">
+		<text>Получай!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_attack_script_attack_15">
+		<text>Жри, сволочь!</text>
+	</string>
+	
+	
+	<!--fight/backup-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_backup_backup_1">
+		<text>На, гад! На!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_backup_backup_2">
+		<text>На тебе, на!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_backup_backup_3">
+		<text>А вот тебе!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_backup_backup_4">
+		<text>На тебе!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_backup_backup_5">
+		<text>Получай!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_backup_backup_4">
+		<text>Жри, сволочь!</text>
+	</string>
+	
+	<!--fight/cover_fire-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_cover_fire_cover_fire_1">
+		<text>Прикрываю!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_cover_fire_cover_fire_2">
+		<text>Прикрываю тебя!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_cover_fire_cover_fire_3">
+		<text>Противника фиксирую!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_cover_fire_cover_fire_4">
+		<text>Держу его!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_cover_fire_cover_fire_5">
+		<text>Спокойно, не высунется!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_cover_fire_cover_fire_6">
+		<text>Давай, я за ним пригляжу!</text>
+	</string>
+	
+	<!--fight/death-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_death_death_1">
+		<text>Ёлк...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_death_death_2">
+		<text>...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_death_death_3">
+		<text>...</text>
+	</string>
+	
+	<!--fight/detour-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_detour_detour_1">
+		<text>Прикрой!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_detour_detour_2">
+		<text>Иду сбоку, прикрой!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_detour_detour_3">
+		<text>Я пошёл, прикрывай!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_detour_detour_4">
+		<text>Прикрой, слеплю его!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_detour_detour_5">
+		<text>Я его сделаю, прикрой!</text>
+	</string>
+	
+	<!--fight/enemy-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_enemy_1">
+		<text>Противник!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_enemy_2">
+		<text>Внимание, противник!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_enemy_3">
+		<text>Оружие к бою!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_enemy_4">
+		<text>Внимание!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_enemy_5">
+		<text>Здесь противник!</text>
+	</string>
+	
+	<!--fight/enemy_down-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_down_enemy_down_1">
+		<text>Ещё зарубка!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_down_enemy_down_2">
+		<text>Завалил!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_down_enemy_down_3">
+		<text>Готов, сволочь!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_down_enemy_down_4">
+		<text>Вот так вот!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_down_enemy_down_5">
+		<text>Отдохни парень!</text>
+	</string>
+	
+	<!--fight/enemy_hit-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_hit_enemy_hit_1">
+		<text>Зацепил!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_hit_enemy_hit_2">
+		<text>В точку!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_hit_enemy_hit_3">
+		<text>Продырявил гада!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_hit_enemy_hit_4">
+		<text>Есть, попал!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_hit_enemy_hit_5">
+		<text>Слопал подарочек!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_hit_enemy_hit_6">
+		<text>Получил — Распишись!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_enemy_hit_enemy_hit_7">
+		<text>Цепанул его!</text>
+	</string>
+	
+	<!--fight/fire-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_fire_fire_1">
+		<text>На, гад, на!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_fire_fire_2">
+		<text>На, тебе, на!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_fire_fire_3">
+		<text>А вот тебе!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_fire_fire_4">
+		<text>На тебе!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_fire_fire_5">
+		<text>Получай!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_fire_fire_6">
+		<text>Жри, сволочь!</text>
+	</string>
+	
+	<!--fight/friend_hitted-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friend_hitted_hit_friend_1">
+		<text>У нас раненый!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friend_hitted_hit_friend_2">
+		<text>Есть трёхсотый!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friend_hitted_hit_friend_3">
+		<text>Есть раненый!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friend_hitted_hit_friend_4">
+		<text>Один трёхсотый!</text>
+	</string>
+	
+	<!--fight/friendly_fire-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friendly_fire_friendly_fire_1">
+		<text>Ты своего задел!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friendly_fire_friendly_fire_2">
+		<text>Ты своего ранил!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friendly_fire_friendly_fire_3">
+		<text>Я свой! Куда стреляешь?!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friendly_fire_friendly_fire_4">
+		<text>Ты что?! Я же свой! Какого чёрта?!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friendly_fire_friendly_fire_5">
+		<text>Какого чёрта?!Я же свой!</text>
+	</string>
+	
+	<!--fight/friendly_grenade-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friendly_grenade_friendly_grenade_1">
+		<text>Да ты что, косорукий?!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friendly_grenade_friendly_grenade_2">
+		<text>Смотри, куда бросаешь, болван!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friendly_grenade_friendly_grenade_3">
+		<text>В чьи ворота играешь, чижик?!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_friendly_grenade_friendly_grenade_4">
+		<text>Ты что творишь?!</text>
+	</string>
+	
+	<!--fight/grenade-->
+	
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_grenade_grenade_1">
+		<text>Граната!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_grenade_grenade_2">
+		<text>Граната!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_grenade_grenade_3">
+		<text>Внимание, граната!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_grenade_grenade_ready_1">
+		<text>Лови гранату!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_grenade_grenade_ready_2">
+		<text>А вот тебе гранату!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_grenade_grenade_ready_3">
+		<text>Гранату на закуску!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_grenade_grenade_ready_4">
+		<text>А гранаты не хочешь?!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_grenade_grenade_ready_5">
+		<text>Получай гранату!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_grenade_grenade_ready_6">
+		<text>А вот кому гранату!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_grenade_grenade_ready_7">
+		<text>Принимай гранату!</text>
+	</string>
+	
+	<!--fight/hit-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_hit_hit_1">
+		<text>Подставился...!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_hit_hit_2">
+		<text>Ух ёб!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_hit_hit_3">
+		<text>Подставился!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_hit_hit_4">
+		<text>Ах ты чёрт!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_hit_hit_5">
+		<text>Ну ты!!</text>
+	</string>
+	
+	<!--fight/post_combat_wait-->
+	<string id="as_sub_characters_voice_human_dolg_3_fight_post_combat_wait_relax_1">
+		<text>Отработали! Вольно.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_post_combat_wait_relax_2">
+		<text>Бой окончен.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_post_combat_wait_relax_3">
+		<text>Всё, отдыхаем.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_post_combat_wait_wait_1">
+		<text>Без команды не расслабляться!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_post_combat_wait_wait_2">
+		<text>Всем быть на готове!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_post_combat_wait_wait_3">
+		<text>Осмотреться!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_post_combat_wait_wait_4">
+		<text>Не спать! Ждём противника!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_post_combat_wait_wait_5">
+		<text>Держать позиции!</text>
+	</string>
+	
+	<!--fight/searching_enemy-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_enemy_lost_1">
+		<text>Противник рядом, ищем его, ищем!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_enemy_lost_2">
+		<text>Его здесь нет, всем искать!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_enemy_lost_3">
+		<text>Вот те на! Где же он?!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_enemy_lost_4">
+		<text>Он где-то здесь, далеко уйти не мог!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_enemy_lost_5">
+		<text>От нас всё равно не уйдёшь!</text>
+	</string>
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_search_1">
+		<text>Делаем его!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_search_2">
+		<text>Возьмём гада!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_search_3">
+		<text>Берём его за жабры!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_search_4">
+		<text>Вперёд, сейчас завалим!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_search_5">
+		<text>Вперёд! Замочим гада!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_search_6">
+		<text>Никуда не денется!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_search_7">
+		<text>Сейчас красавца слепим!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_searching_enemy_search_8">
+		<text>Сейчас мы его...!</text>
+	</string>
+	
+	<!--fight/threat-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_threat_threat_close_1">
+		<text>Всё, ты труп!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_threat_threat_close_2">
+		<text>Тебе конец!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_threat_threat_close_3">
+		<text>Всё, тебе конец!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_threat_threat_close_4">
+		<text>Ты спёкся!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_threat_threat_distant_1">
+		<text>В расход у меня пойдёшь!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_threat_threat_distant_2">
+		<text>Вот тут я тебя и кончу!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_threat_threat_distant_3">
+		<text>Скоро я тебя кончу!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_threat_threat_distant_4">
+		<text>Скоро тебе крышка!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_threat_threat_distant_5">
+		<text>Не уйдёшь отсюда, гад!</text>
+	</string>
+	
+	<!--fight/tolls-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_fight_tolls_tolls_1">
+		<text>Есть потери!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_tolls_tolls_2">
+		<text>У нас потери!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_tolls_tolls_3">
+		<text>У нас минус один!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_tolls_tolls_4">
+		<text>Один выбыл!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_fight_tolls_tolls_5">
+		<text>У нас двухсотый!</text>
+	</string>
+	
+	<!--help/combat-->
+	<string id="as_sub_characters_voice_human_dolg_3_help_combat_coming_1">
+		<text>Сталкер, здесь Долг! Мы на подходе!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_combat_coming_2">
+		<text>Держись, сталкер, держись! Идём на выручку!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_combat_coming_3">
+		<text>Здесь Долг! Идём на помощь!</text>
+	</string>
+	
+	<!--help/wounded-->
+
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_kill_wounded_1">
+		<text>Лови гостинец.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_kill_wounded_2">
+		<text>А это — на посошок.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_kill_wounded_3">
+		<text>А вот тебе шиш.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_kill_wounded_4">
+		<text>Отходную не заказывали?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_kill_wounded_5">
+		<text>Жить-то как охота, верно.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_medkit_1">
+		<text>Терпи брат, сейчас чиниться будем.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_medkit_2">
+		<text>Тих-тих-тих, я уже тут, подремонтируем тебя малёхо, и всё будет нормально.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_medkit_3">
+		<text>Ну всё-всё, не стони, не стони, сейчас помогу.</text>
+	</string>
+	
+	<!--help/wounded_heavy-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_heavy_help_2">
+		<text>...Ах, ты, а.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_heavy_help_3">
+		<text>...Ммгх, чёрт...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_heavy_help_5">
+		<text>...Чёрт, как это я? Как же так, а?...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_heavy_help_6">
+		<text>...Хана..Хана мне...</text>
+	</string>
+	
+	<!--help/wounded_thanx-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_thanx_thanx_1">
+		<text>Вот это выручил..</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_thanx_thanx_2">
+		<text>Спасибо друг..</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_thanx_thanx_3">
+		<text>Извини, что припахал..</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_thanx_thanx_4">
+		<text>Спасибо, парень..</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_thanx_thanx_5">
+		<text>Спасибо, друг, спасибо..</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_help_wounded_thanx_thanx_6">
+		<text>Слушай, я.. Спасибо тебе.</text>
+	</string>
+	
+	<!--reactions/box-->
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_box_reaction_box_1">
+		<text>Ребят, разъясним тут кое-кому, что красть нехорошо?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_box_reaction_box_2">
+		<text>Тут крысятничает кто-то.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_box_reaction_box_3">
+		<text>Глядите-ка, залез к нам кто-то, совсем страх потеряли.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_box_reaction_box_4">
+		<text>Ну что, народ, проучим ворюгу?</text>
+	</string>
+	
+	<!--reactions/joke-->
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_joke_reaction_joke_1">
+		<text>Ну, и в чём тут соль?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_joke_reaction_joke_2">
+		<text>А хорошо, хе-хе!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_joke_reaction_joke_3">
+		<text>Да сто лет ему в обед и вот такая борода!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_joke_reaction_joke_4">
+		<text>Слушай, завязывал бы ты хохмить, ну задолбал, честное слово!</text>
+	</string>
+	
+	<!--reactions/music-->
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_music_reaction_music_1">
+		<text>Ох хорошооо.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_music_reaction_music_2">
+		<text>Ну порадовал-порадовал...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_music_reaction_music_3">
+		<text>Могёшь...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_music_reaction_music_4">
+		<text>Мастер, ну!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_music_reaction_music_5">
+		<text>Самому, что ли, играть научиться..</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_music_reaction_music_6">
+		<text>Ну.. эт ты как-то не вов..</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_music_reaction_music_7">
+		<text>А и правда ничего..</text>
+	</string>
+	
+	<!--reactions/story-->
+
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_story_laughter_1">
+		<text>*смех* </text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_story_laughter_2">
+		<text>*смех* </text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_story_laughter_3">
+		<text>*смех* </text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_reactions_story_laughter_4">
+		<text>*смех* ничего так! да?</text>
+	</string>
+	
+	<!--states/idle-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_1">
+		<text>...Эх, завалиться бы щас подрыхнуть... минут так на 600...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_2">
+		<text>...Эх, вот вернусь — после такого везде хорошо будет, в любой дыре...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_3">
+		<text>...Однако, дерьмова..ситуёвина складывается, сколько уже тут паримся, а подмоги — почти никакой...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_4">
+		<text>...Ай, и сколько тут ещё дряни всякой, чистить и чистить...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_5">
+		<text>...Таки надо было побольше колец вплести.. А ведь как знал ...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_6">
+		<text>...Ёлки-палки, опять забыл старые закладки проверить.. Как бы не пошуровал никто...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_7">
+		<text>...Ух, пожрать бы сейчас основательно...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_8">
+		<text>...Нет, всё равно. Пока Зону не сделаем — не уйдём отсюда. Права у нас такого нет. Не дай бог в мир такое выползет...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_9">
+		<text>...Да... Вот она, работа — других защищать. Узнать бы ещё, кто за весь этот цирк ответить должен...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_10">
+		<text>...И как там мои? Что там у них?... Знать бы...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_11">
+		<text>...А группа моя?... Никого уже. Никого...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_12">
+		<text>...Ну и ухайдокался я — в полный ноль. А раскисать пока нельзя. Ох, нельзя...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_13">
+		<text>...Вот как вернёмся...Кто жив останется...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_14">
+		<text>...Зона...Да мы все теперь в Зоне, с головы до ног. Я без карты уже по ней где хочешь могу...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_15">
+		<text>...А зверьё тут... Да и люди, не особо лучше...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_16">
+		<text>...Ну, если повезёт... Найдем тех, кто всё это устроил, и поговорим! Душевно так поговорим! По-мужски! ...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_17">
+		<text>...У солдата вечность впереди. Ты её со старостью не путай. Кукушка.. Хах, хреново тут, с кукушками, спросить не у кого...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_18">
+		<text>...Вот зверьё — ему всегда хорошо. Нашёл поляну с грибами — тут тебе и стол. А ты таскай на себе паёк, если в рейд на неделю...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_19">
+		<text>...Нет, ну "Свобода" — анекдот натурально. Набежало в Зону дебилов накуренных. Хотя в боевых вопросах они неплохо понимают, ничего не скажешь...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_20">
+		<text>...Эх погода-погода. Что ж ты такая переменчивая?...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_21">
+		<text>...*зевок* Что, защитник человечества? Спать хочешь? Нельзя. Люди надеются на тебя. Как же, надеются. Нифига они про нас не знают! Да и хрен с ней, со славой. Разобраться бы с этой Зоной...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_22">
+		<text>...Чёрт, а ведь какие уроды: "Свобода всем даром". Какая тут свобода? Выпустить тварей за периметр? Сами шизанутые так в сторонку отойдите, не мешайте работать...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_23">
+		<text>...Нет, ну чего этим Свободовцам надо? Чтобы Зону не трогали? Да как такое можно нетронутым оставлять! Это ж не заповедник, блин, тут смерть кругом...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_24">
+		<text>...Ах, если б уроды всякие не мешались, может мы Зону уже и вычистили бы до самого донышка...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_25">
+		<text>...*кашель*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_26">
+		<text>...*кашель*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_27">
+		<text>...*кашель*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_28">
+		<text>...*кашель*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_29">
+		<text>...*кашель*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_30">
+		<text>...*кашель*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_31">
+		<text>...*кашель*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_32">
+		<text>...*зевок*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_33">
+		<text>...*зевок*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_34">
+		<text>...*вздох*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_35">
+		<text>...*вздох*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_36">
+		<text>...*вздох*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_37">
+		<text>...Надо будет патронов побольше с собой взять. Чёрт его знает, какая тут нечисть на дороге попадётся...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_38">
+		<text>...Места ведь тут совсем дикие... ну направили ребят проход в Припять искать. Ни тебе ребят, ни следов, как в воду ушли, с концами...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_39">
+		<text>...Ох чую я, братцы... Нехорошее скоро будет что-то, ой нехорошее...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_40">
+		<text>...Ох, а руки-то, руки как чешутся кому-нибудь из Свободы морду набить...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_41">
+		<text>...Да уж, дожили, со Свободой, чтоб её...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_idle_idle_42">
+		<text>...Эх, найти бы бункер поцелее, да сделать там базу, чтобы по всем правилам...</text>
+	</string>
+	
+	<!--states/loot-->
+	<string id="as_sub_characters_voice_human_dolg_3_states_loot_loot_bad_1">
+		<text>Да уж, снаряги — как на том бедуине.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_loot_loot_bad_2">
+		<text>Бедноватый, однако, был парень.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_loot_loot_bad_3">
+		<text>Тьфу ты.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_loot_loot_begin_1">
+		<text>Ну-ка ну-ка...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_loot_loot_begin_2">
+		<text>Поглядим, чем ты богатый...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_loot_loot_begin_3">
+		<text>Проверим, что там у тебя...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_loot_loot_good_1">
+		<text>Неплохо.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_loot_loot_good_2">
+		<text>Нормально.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_loot_loot_good_3">
+		<text>А хорошо, что пошарить не поленился.</text>
+	</string>
+	
+	<!--states/meet-->
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_hello_1">
+		<text>Чего расскажешь хорошего?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_hello_2">
+		<text>Ну? Здарова!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_hello_3">
+		<text>Время дорого — рассказывай.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_hello_4">
+		<text>спокойн. Чем могу помочь, сталкер?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_hello_5">
+		<text>Какие новости, сталкер?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_hello_6">
+		<text>Да ты рассказывай, с чем пришёл!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_hello_7">
+		<text>Как жизнь?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_hide_weapon_1">
+		<text>Оружие прибери, дружище.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_hide_weapon_2">
+		<text>Оружие спрячь.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_hide_weapon_3">
+		<text>Оружие за спину.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_hide_weapon_4">
+		<text>Спрячь оружие, сталкер.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_stop_1">
+		<text>Нормально пообщались.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_stop_2">
+		<text>Ладно, будем считать, что поговорили.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_stop_3">
+		<text>Куча времени коту под хвост!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_stop_4">
+		<text>Понятно. Глухонемой.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_stop_5">
+		<text>Отлично помолчал. Талант.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_stop_6">
+		<text>Да... И откуда такие берутся?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_default_1">
+		<text>Нет, сейчас не поговорим.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_default_2">
+		<text>Поговорить не получится, извини.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_default_3">
+		<text>Я не могу сейчас разговаривать.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_fight_1">
+		<text>В другой раз поговорим!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_fight_2">
+		<text>Потом, потом поговорим, потом!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_fight_3">
+		<text>Не время языки чесать!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_talk_leader_1">
+		<text>По всем вопросам — к командиру отряда.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_talk_leader_2">
+		<text>Со всеми вопросами — к командиру.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_talk_leader_3">
+		<text>Иди с командиром говори.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_weapon_1">
+		<text>Убери свою пушку — тогда и разговор будет.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_weapon_2">
+		<text>Так: или пушку убери, или дуй отсюда.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_weapon_3">
+		<text>Когда оружие спрячешь — тогда и поговорим.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_weapon_4">
+		<text>Оружие убери, я сказал.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_weapon_5">
+		<text>Нет, так разговора не выйдет. Спрячь пукалку сначала.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_use_no_weapon_6">
+		<text>Что, не можешь со стволом расстаться?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_wait_1">
+		<text>Моё терпение на пределе!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_wait_2">
+		<text>Тебе язык отрезали что ли?!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_wait_3">
+		<text>Ну ты будешь говорить что-то?!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_wait_4">
+		<text>Слушай, не отнимай моё время — говори скорей, что надо!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_wait_5">
+		<text>Ой, не томи, выкладывай.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_wait_6">
+		<text>Так и будешь стоять и молчать?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_wait_7">
+		<text>Говори быстрее, времени неособо!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_wait_8">
+		<text>Я ждать уже утомился!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_meet_meet_wait_9">
+		<text>И сколько мне ждать?</text>
+	</string>
+	
+	<!--states/panic_human-->
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_human_panic_human_1">
+		<text>Вот блин.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_human_panic_human_2">
+		<text>Какая ж ты гадина, а.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_human_panic_human_3">
+		<text>Отцепись ты.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_human_panic_human_4">
+		<text>Хитёр, гад.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_human_panic_human_5">
+		<text>Задолбал, сволочь.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_human_panic_human_6">
+		<text>Вот пристал, дуремар.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_human_panic_human_7">
+		<text>Всё, достал.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_human_panic_human_8">
+		<text>Да пошёл ты!</text>
+	</string>
+	
+	<!--states/panic_monster-->
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_monster_panic_monster_1">
+		<text>Чёрт, зараза.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_monster_panic_monster_2">
+		<text>Вот сволочь.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_monster_panic_monster_3">
+		<text>Ах ты ж ёлка.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_monster_panic_monster_4">
+		<text>Развелось вас бл.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_panic_monster_panic_monster_5">
+		<text>Отцепись, мразь.</text>
+	</string>
+	<!--states/sleep-->
+
+	<string id="as_sub_characters_voice_human_dolg_3_states_sleep_sleep_1">
+		<text>...*храп*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_sleep_sleep_2">
+		<text>...*храп*...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_states_sleep_sleep_3">
+		<text>...*храп*...</text>
+	</string>
+
+	<!--talk/intros-->
+
+	<string id="as_sub_characters_voice_human_dolg_3_talk_intros_intro_joke_1">
+		<text>Ну вот, значит:</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_intros_intro_joke_2">
+		<text>А вот чё я ещё слышал:</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_intros_intro_joke_3">
+		<text>Короче хохма!:</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_intros_intro_joke_4">
+		<text>А такое слышали?:</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_intros_intro_music_1">
+		<text>А теперь музыкальная пауза!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_intros_intro_music_2">
+		<text>Сейчас я вам сыграю... чё бы сыграть-то?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_intros_intro_music_3">
+		<text>Эх, без музыки и радости нет!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_intros_intro_music_4">
+		<text>Сейчас будет музыка.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_intros_intro_music_5">
+		<text>Вот послушайте.</text>
+	</string>
+	
+	<!--talk/jokes-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_talk_jokes_joke_1">
+		<text>Накопил, значит, сталкер денег. Купил себе домик у реки, обмыл это дело. Утром с бодуна заходит в сарай, бьётся о косяк, наступает на грабли, отскакивает, поскальзывается на коровьей какашке, потом падает в свиное корыто, в это время лопата со стены срывается и бьёт ему по горбу. Оклемался, выполз из сарая, лежит: "И пусть мне после этого кто-то ещё раз скажет, что аномалии только в Зоне существуют!"</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_jokes_joke_2">
+		<text>Сидят два свободовца, курят, тут вбегает такса одного из них, другой спрашивает:"Слушай, что-то у твоей собаки ноги какие-то короткие." Тот посмотрел внимательно:"Да нет, до земли вроде достают".</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_jokes_joke_3">
+		<text>Два свободовца, значит, сидят и размышляют, один говорит:"По-моему, нужно хорошенько напиться, чтобы принять какое-то важное решение." А другой ему:"А по-моему чтобы напиться, никакого решения принимать не нужно"</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_jokes_joke_4">
+		<text>Бредёт кровосос по лесу, жрать охота. Как назло, ни одного сталкера вокруг. Вдруг навстречу ему другой кровосос бежит, кровь по морде аж стекает. Ну первый к нему:"Ой, свезло тебе, где это ты так?" А тот отвечает:"Вон видишь дерево на холме толстое?" — "Вижу" — "А я вот не увидел"</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_jokes_joke_5">
+		<text>Один свободовец говорит другому:"Знаешь, я больше никогда-никогда в жизни не буду есть грибы" — "Это почему-же?" — "Да я им вчера обещал"</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_jokes_joke_6">
+		<text>Сидят два свободовца, покурили, один другому говорит:"Такую тему слышал: трава в два раза жизнь уменьшает!" — "Это как?" — "Ну вот тебе сколько лет?" — "Ну типа 25" — "Ну вот, а без травы уже полсотни было бы!"</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_jokes_joke_7">
+		<text>Сидят, значит, на взгорке два свободовца, укуренные, ясное дело, до зелёных мельников. Тут раз, кровосос на них из кустов! Первый свободовец услышал шум, поднял голову, и обомлел:"Ёпта, кровосос". Второй тоже так голову подымает и говорит задумчиво:"Оо, блин, такая же херня"</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_jokes_joke_8">
+		<text>Сидит свободовец на улице в Лиманске, солнышко греет, он на нём дремлет. Тут видит: сталкер идёт и прям на аномалию "Карусель". Свободовец ему:"Дядя..., слышь. Ты.. дядя это... Опа</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_jokes_joke_9">
+		<text>Приходит раз свободовец к медику на Янове и жалуется, мол плохо ему последнее время. Костоправ значит его посмотрел всего, и говорит: "Придётся тебе полечиться — травки попить". У свободовца аж глаза на лоб полезли:"Ты, доктор, гонишь, ты мне ещё скажи шприцы покурить!"</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_jokes_joke_10">
+		<text>Пошла группа свободовцев в рейд, шли-шли, решили привал сделать, присели, ну и обкурились. И как давай садить в белый свет, стреляли пока всё не выстрелили. Как затихло, из кустов сталкер-одиночка обалдевший поднимается:"Вы чё это ребята?" — "Да ты чё, мужик, мы же еле отбились от этих, как их?, эээ... О! Вороны! Вороны, точняк!" — "Чегооо?!?" — "Да, да ты знаешь! Агрессивные такие, страшные, с КЛЮВАМИ!"</text>
+	</string>
+	
+	<!--talk/use-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_abuse_1">
+		<text>Иди ты!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_abuse_2">
+		<text>Да пошёл ты!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_abuse_3">
+		<text>Ух я-то!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_default_1">
+		<text>Нет, сейчас не поговорим.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_default_2">
+		<text>Не выйдет сейчас разговора.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_default_3">
+		<text>Поговорить не получится, извини.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_default_4">
+		<text>Не будет разговора, сталкер.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_default_5">
+		<text>Я не могу сейчас разговаривать.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_fight_1">
+		<text>Ты что сдурел?!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_fight_2">
+		<text>Нашёл время!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_fight_3">
+		<text>В другой раз поговорим!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_fight_4">
+		<text>Потом, потом поговорим, потом!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_fight_5">
+		<text>Иди ты, с разговорами!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_fight_6">
+		<text>Не время языки чесать!</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_sleep_1">
+		<text>Да пошёл ты... Нашёл занятие... Людей будить...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_sleep_2">
+		<text>...иди ты...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_sleep_3">
+		<text>*зевок* ой не буду я.. не буду я... не буду...</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_weapon_1">
+		<text>Оружие убери — поговорим.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_weapon_2">
+		<text>Спрячь оружие — тогда и разговор.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_weapon_3">
+		<text>Оружием только не размахивай.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_weapon_4">
+		<text>Ты сперва оружие убери, потом поговорим.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_talk_use_no_weapon_5">
+		<text>Когда оружие спрячешь — тогда и поговорим.</text>
+	</string>
+	
+	<!--threat/back_off-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_threat_back_off_backoff_1">
+		<text>Знаешь, шёл бы ты отсюда.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_back_off_backoff_2">
+		<text>Пока что вали отсюда, парень.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_back_off_backoff_3">
+		<text>Уходи, нечего тебе здесь делать.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_back_off_backoff_4">
+		<text>Лучше бы тебе смыться отсюда на время.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_back_off_backoff_5">
+		<text>Погуляй где-нибудь подальше.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_back_off_backoff_6">
+		<text>Скройся с моих глаз на время, ладно?</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_back_off_backoff_7">
+		<text>Катись пока отсюда, сталкер, как-нибудь потом заглянешь.</text>
+	</string>
+	
+	<!--threat/drop_weapon-->
+	
+	<string id="as_sub_characters_voice_human_dolg_3_threat_drop_weapon_dropweapon_1">
+		<text>Опусти оружие.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_drop_weapon_dropweapon_2">
+		<text>Оружие прибери, дружище.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_drop_weapon_dropweapon_3">
+		<text>Парень, оружие спрячь.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_drop_weapon_dropweapon_4">
+		<text>Убрать оружие.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_drop_weapon_dropweapon_5">
+		<text>Сталкер, убери оружие.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_drop_weapon_dropweapon_6">
+		<text>Оружие спрячь, сталкер.</text>
+	</string>
+	<string id="as_sub_characters_voice_human_dolg_3_threat_drop_weapon_dropweapon_7">
+		<text>Без оружия в руках, понятно?</text>
+	</string>
+
+</string_table>

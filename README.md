@@ -150,3 +150,4 @@
 - v0.13.7 Merge bandit_3 sub-folders files into one file
 - v0.13.8 Merge bandit_4 sub-folders files into one file
 - v0.13.9 (VodoXleb): English Translations for Duty 1, 3
+- v0.13.10 (VodoXleb): Russian Translations for Duty 1, 3
