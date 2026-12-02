@@ -152,3 +152,4 @@
 - v0.13.9 (VodoXleb): English Translations for Duty 1, 3
 - v0.13.10 (VodoXleb): Russian Translations for Duty 1, 3
 - v0.13.11 (VodoXleb): Russian Translations for Killer 1, 3 and Monolith 3
+- v0.13.12 Grammatical Changes for English Translations

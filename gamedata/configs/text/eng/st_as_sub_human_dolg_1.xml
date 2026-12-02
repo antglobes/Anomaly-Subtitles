@@ -9,7 +9,7 @@
 		<text>And the work begins!</text>
 	</string>
 	<string id="as_sub_characters_voice_human_dolg_1_alife_attack_actor_in_battle_3">
-		<text>Clean it to zero!</text>
+		<text>Clean it so there's nothing left</text>
 	</string>
 	<string id="as_sub_characters_voice_human_dolg_1_alife_attack_attack_begin_1">
 		<text>Attention, prepare for battle!</text>
@@ -50,7 +50,7 @@
 		<text>Destroy the enemy!</text>
 	</string>
 	<string id="as_sub_characters_voice_human_dolg_1_fight_attack_attack_6">
-		<text>Clean them to zero!</text>
+		<text>Clean it so there's nothing left</text>
 	</string>
 	
 	<string id="as_sub_characters_voice_human_dolg_1_fight_attack_attack_many_1">
@@ -86,7 +86,7 @@
 		<text>Destroy the enemy!</text>
 	</string>
 	<string id="as_sub_characters_voice_human_dolg_1_fight_attack_script_attack_3">
-		<text>Clean them to zero!</text>
+		<text>Clean it so there's nothing left</text>
 	</string>
 	<string id="as_sub_characters_voice_human_dolg_1_fight_attack_script_attack_4">
 		<text>Take everyone down!</text>
@@ -627,7 +627,7 @@
 		<text>...How much shit is still here, so much cleaning to do...</text>
 	</string>
 	<string id="as_sub_characters_voice_human_dolg_1_states_idle_idle_5">
-		<text>...Should have sewed more mails in.. I knew it ...</text>
+		<text>...Should have sewn more chainmail in.. I knew it ...</text>
 	</string>
 	<string id="as_sub_characters_voice_human_dolg_1_states_idle_idle_6">
 		<text>...Damn, forgot to check old stashes again... If only someone rummages them...</text>
